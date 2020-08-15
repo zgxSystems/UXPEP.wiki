@@ -57,13 +57,13 @@
 
 <i>This preference controls the state of smooth scrolling.</i>
 
-<b>gfx.canvas.azure.backends - skia,cg,cairo</b>
+<b>gfx.canvas.azure.backends - direct2d1.1,skia,cg,cairo</b>
 
-<i>This preference determines the backend to use when rendering the page canvas.</i>
+<i>This preference determines the backend to use when rendering the page canvas. Windows systems will default to Direct2D, with Skia as a fallback. macOS systems will default to Skia, with Core Graphics as a fallback. UNIX systems will default to Skia, with Cairo as a fallback.</i>
 
-<b>gfx.content.azure.backends - skia,cg,cairo</b>
+<b>gfx.content.azure.backends - direct2d1.1,skia,cg,cairo</b>
 
-<i>This preference determines the backend to use when rendering page content.</i>
+<i>This preference determines the backend to use when rendering the page canvas. Windows systems will default to Direct2D, with Skia as a fallback. macOS systems will default to Skia, with Core Graphics as a fallback. UNIX systems will default to Skia, with Cairo as a fallback.</i>
 
 <b>gfx.webrender.all - true</b>
 
