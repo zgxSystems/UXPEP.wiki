@@ -39,16 +39,14 @@ Engine Three – Resource Efficiency
 2. browser.cache.disk.enable;false
 3. browser.cache.memory.max_entry_size;640
 4. browser.cache.offline.enable;false
-5. browser.fullscreen.animate;false
-6. browser.fullscreen.animateUp;0
-7. browser.sessionhistory.max_entries;9
-8. browser.sessionhistory.max_total_viewers;0
-9. browser.sessionstore.interval;900000
-10. browser.tabs.animate;false
-11. browser.urlbar.delay;0
-12. media.webm.enabled;false
-13. memory.free_dirty_pages;true
-14. network.dns.disableIPv6;true
+5. browser.sessionhistory.max_entries;9
+6. browser.sessionhistory.max_total_viewers;0
+7. browser.sessionstore.interval;900000
+8. browser.tabs.animate;false
+9. browser.urlbar.delay;0
+10. media.webm.enabled;false
+11. memory.free_dirty_pages;true
+12. network.dns.disableIPv6;true
 
 
 Engine Four – Browser Hardening
