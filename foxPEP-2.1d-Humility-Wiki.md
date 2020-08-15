@@ -121,14 +121,6 @@
 
 <i>This preference determines if the browser will cache data when offline to use in the future.</i>
 
-<b>browser.fullscreen.animate - false</b>
-
-<i>This preference determines if newer browsers will animate a transition into full screen view.</i>
-
-<b>browser.fullscreen.animateUp - 0</b>
-
-<i>This preference determines if older browsers will animate a transition into full screen view.</i>
-
 <b>browser.sessionhistory.max_entries - 9</b>
 
 <i>This preference determines how many previous pages the browser can keep cached.</i>
