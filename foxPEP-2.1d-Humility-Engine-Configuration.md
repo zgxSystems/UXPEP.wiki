@@ -19,8 +19,8 @@ Engine Two – Scrolling Fluidity
 -
 
 1. general.smoothScroll;false
-2. gfx.canvas.azure.backends;cg,skia,cairo
-3. gfx.content.azure.backends;cg,skia,cairo
+2. gfx.canvas.azure.backends;direct2d1.1,skia,cg,cairo
+3. gfx.content.azure.backends;direct2d1.1,skia,cg,cairo
 4. gfx.webrender.all;true
 5. layers.offmainthreadcomposition.frame-rate;60
 6. layout.frame_rate;60
