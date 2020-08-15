@@ -100,6 +100,10 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 <B>Engine Three – Resource Efficiency</b>
 -
 
+<b>accessibility.force_disabled - 1</b>
+
+<i>This preference determines the state of the browser’s built-in accessibility tools.</i>
+
 <b>browser.cache.disk.enable - false</b>
 
 <i>This preference determines if the browser will use the system hard disk for caching.</i>
@@ -147,6 +151,10 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 <b>memory.free_dirty_pages - true</b>
 
 <i>This preference manages intelligent memory allocation.</i>
+
+<b>network.dns.disableIPv6 - true</b>
+
+<i>This preference controls the state of IPv6 queries.</i>
 
 
 <b>Engine Four – Browser Hardening</b>
