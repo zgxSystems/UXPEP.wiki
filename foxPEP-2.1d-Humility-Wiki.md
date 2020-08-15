@@ -1,8 +1,13 @@
-Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
-
-
 <b>Engine One – Content Rendering</b>
 -
+
+<b>gfx.color_management.mode - 0</b>
+
+<i>This preference controls if the browser will use the built-in color management tool for content.</i>
+
+<b>gfx.xrender.enabled - true</b>
+
+<i>This preference controls if the browser will use the X server for page rendering (if applicable).</i>
 
 <b>gl.msaa-level - 0</b>
 
@@ -42,7 +47,7 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <b>nglayout.initialpaint.delay - 0</b>
 
-<i>"Mozilla applications render web pages incrementally - they display what's been received of a page before the entire page has been downloaded. Since the start of a web page normally doesn't have much useful information to display, Mozilla applications will wait a short interval before first rendering a page. This preference controls that interval."</i>
+<i>This preference controls how long the browser will wait to repaint the page while loading.</i>
 
 
 <b>Engine Two – Scrolling Fluidity</b>
@@ -52,11 +57,11 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <i>This preference controls the state of smooth scrolling.</i>
 
-<b>gfx.canvas.azure.backends - cg,skia,cairo</b>
+<b>gfx.canvas.azure.backends - skia,cg,cairo</b>
 
 <i>This preference determines the backend to use when rendering the page canvas.</i>
 
-<b>gfx.content.azure.backends - cg,skia,cairo</b>
+<b>gfx.content.azure.backends - skia,cg,cairo</b>
 
 <i>This preference determines the backend to use when rendering page content.</i>
 
@@ -86,7 +91,7 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <b>toolkit.scrollbox.smoothScroll - false</b>
 
-<i>"When more tabs are present on the tab strip than can be displayed at once, the tab strip becomes scrollable to handle the overflow. Switching to another tab that is not currently in view will cause the tab strip to scroll so that the tab is visible. This preference determines whether to scroll the new tab into view smoothly, or to have it snap into view."</i>
+<i>This preference determines the state of smooth scrolling for whenever panning between tabs.</i>
 
 <b>toolkit.scrollbox.verticalScrollDistance - 5</b>
 
@@ -130,7 +135,7 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <b>browser.sessionhistory.max_total_viewers - 0</b>
 
-<i>“This preference limits the maximum number of pages stored in memory.”</i>
+<i>This preference determines how many pages the browser will store in memory for later use.</i>
 
 <b>browser.sessionstore.interval - 900000</b>
 
@@ -166,7 +171,7 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <b>browser.send_pings - false</b>
 
-<i>"The Web Applications 1.0 specification (also known as HTML5) defines a new attribute for <a> elements: ping. This attribute contains one or more URIs to “ping” (send a POST request to) when the user clicks the link. The attribute would be useful for letting websites track visitors’ clicks."</i>
+<i>This preference controls websites’ ability to track all clicks made.</i>
 
 <b>datareporting.policy.dataSubmissionEnabled - false</b>
 
@@ -202,15 +207,15 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <b>network.cookie.cookieBehavior - 1</b>
 
-<i>"This preference controls how the browser allows cookies."</i>
+<i>This preference controls how the browser manages cookies.</i>
 
 <b>network.http.referer.trimmingPolicy - 1</b>
 
-<i>"Controls how much referrer to send regardless of origin."</i>
+<i>This preference controls the amount of referrer to send regardless of origin.</i>
 
 <b>network.http.referer.XOriginTrimmingPolicy - 1</b>
 
-<i>"Controls how much referrer to send across origins."</i>
+<i>This preference controls the amount of referrer to send between origins.</i>
 
 <b>network.http.speculative-parallel-limit - 0</b>
 
@@ -218,7 +223,7 @@ Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 <b>network.IDN_show_punycode - true</b>
 
-<i>"IDN support allows users to enter domain names containing extended characters that aren’t supported in “standard” URLs. This makes it possible for international websites to register domain names using characters native to local languages. In order to expand the number of characters allowable in domain names to include all Unicode characters, a type of encoding called "Punycode" was developed. This encoding uses legal characters in domain names—dashes, letters, and numbers—to represent Unicode characters. When IDN support is enabled, Mozilla recognizes domain names encoded this way and converts them into Unicode strings. Thus, a domain name that looks like http://xn--tdali-d8a8w.lv/ is converted into a domain name that looks like http://tūdaliņ.lv. Mozilla’s initial response to phishing attacks using IDNs (after disabling IDNs entirely) was to display the punycode form of IDN URLs. This preference determines whether all IDNs displayed in the browser are displayed as punycode or as Unicode."</i>
+<i>This preference controls if IDNs are displayed as punycode instead of Unicode.</i>
 
 <b>network.predictor.enabled - false</b>
 
