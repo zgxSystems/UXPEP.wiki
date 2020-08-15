@@ -10,7 +10,7 @@ Engine One – Content Rendering
 7. layers.acceleration.enabled;true
 8. layers.acceleration.force-enabled;true
 9. layers.componentalpha.enabled;false
-<b>10.</b> nglayout.initialpaint.delay;0
+10. nglayout.initialpaint.delay;0
 
 
 Engine Two – Scrolling Fluidity
@@ -25,7 +25,7 @@ Engine Two – Scrolling Fluidity
 7. layout.frame_rate.precise;true
 8. mousewheel.acceleration.start;1
 9. mousewheel.min_line_scroll_amount;20
-<b>10.</b> toolkit.scrollbox.smoothScroll;false
+10. toolkit.scrollbox.smoothScroll;false
 11. toolkit.scrollbox.verticalScrollDistance;5
 12. webgl.max-warnings-per-context;0
 
@@ -42,7 +42,7 @@ Engine Three – Resource Efficiency
 7. browser.sessionhistory.max_total_viewers;0
 8. browser.sessionstore.interval;900000
 9. browser.tabs.animate;false
-<b>10.</b> browser.urlbar.delay;0
+10. browser.urlbar.delay;0
 11. media.webm.enabled;false
 12. memory.free_dirty_pages;true
 
@@ -59,7 +59,7 @@ Engine Four – Browser Hardening
 7. geo.enabled;false
 8. media.navigator.enabled;false
 9. media.peerconnection.enabled;false
-<b>10.</b> network.allow-experiments;false
+10. network.allow-experiments;false
 11. network.cookie.cookieBehavior;1
 12. network.http.referer.trimmingPolicy;1
 13. network.http.referer.XOriginTrimmingPolicy;1
@@ -69,7 +69,7 @@ Engine Four – Browser Hardening
 17. privacy.firstparty.isolate;true
 18. privacy.trackingprotection.enabled;true
 19. privacy.trackingprotection.cryptomining.enabled;true
-<b>20.</b> privacy.trackingprotection.fingerprinting.enabled;true
+20. privacy.trackingprotection.fingerprinting.enabled;true
 21. social.remote-install.enabled;false
 22. social.toast-notifications.enabled;false
 
