@@ -6,7 +6,7 @@ Engine One – Content Rendering
 3. gl.msaa-level;0
 4. gl.multithreaded;true
 5. image.cache.timeweight;0
-6. image.mem.decode_bytes_at_a_time;49152
+6. image.mem.decode_bytes_at_a_time;65536
 7. image.mem.max_ms_before_yield;0
 8. image.onload.decode.limit;0
 9. layers.acceleration.enabled;true
