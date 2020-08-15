@@ -1,6 +1,3 @@
-<b>Release 2.1 <i>Humility</i></b>
--
-
 Quoted descriptions from wiki.mozilla.org or kb.mozillazine.org
 
 
