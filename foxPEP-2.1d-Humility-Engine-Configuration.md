@@ -1,16 +1,18 @@
 Engine One – Content Rendering
 -
 
-1. gl.msaa-level;0
-2. gl.multithreaded;true
-3. image.cache.timeweight;0
-4. image.mem.decode_bytes_at_a_time;49152
-5. image.mem.max_ms_before_yield;0
-6. image.onload.decode.limit;0
-7. layers.acceleration.enabled;true
-8. layers.acceleration.force-enabled;true
-9. layers.componentalpha.enabled;false
-10. nglayout.initialpaint.delay;0
+1. gfx.color_management.mode;0
+2. gfx.xrender.enabled;true
+3. gl.msaa-level;0
+4. gl.multithreaded;true
+5. image.cache.timeweight;0
+6. image.mem.decode_bytes_at_a_time;49152
+7. image.mem.max_ms_before_yield;0
+8. image.onload.decode.limit;0
+9. layers.acceleration.enabled;true
+10. layers.acceleration.force-enabled;true
+11. layers.componentalpha.enabled;false
+12. nglayout.initialpaint.delay;0
 
 
 Engine Two – Scrolling Fluidity
