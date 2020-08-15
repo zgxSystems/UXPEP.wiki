@@ -33,18 +33,20 @@ Engine Two – Scrolling Fluidity
 Engine Three – Resource Efficiency
 -
 
-1. browser.cache.disk.enable;false
-2. browser.cache.memory.max_entry_size;640
-3. browser.cache.offline.enable;false
-4. browser.fullscreen.animate;false
-5. browser.fullscreen.animateUp;0
-6. browser.sessionhistory.max_entries;9
-7. browser.sessionhistory.max_total_viewers;0
-8. browser.sessionstore.interval;900000
-9. browser.tabs.animate;false
-10. browser.urlbar.delay;0
-11. media.webm.enabled;false
-12. memory.free_dirty_pages;true
+1. accessibility.force_disabled;1
+2. browser.cache.disk.enable;false
+3. browser.cache.memory.max_entry_size;640
+4. browser.cache.offline.enable;false
+5. browser.fullscreen.animate;false
+6. browser.fullscreen.animateUp;0
+7. browser.sessionhistory.max_entries;9
+8. browser.sessionhistory.max_total_viewers;0
+9. browser.sessionstore.interval;900000
+10. browser.tabs.animate;false
+11. browser.urlbar.delay;0
+12. media.webm.enabled;false
+13. memory.free_dirty_pages;true
+14. network.dns.disableIPv6;true
 
 
 Engine Four – Browser Hardening
