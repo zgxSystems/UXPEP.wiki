@@ -21,7 +21,7 @@
 
 <i>This preference controls how long the browser will keep images cached before discarding.</i>
 
-<b>image.mem.decode_bytes_at_a_time - 49152</b>
+<b>image.mem.decode_bytes_at_a_time - 65536</b>
 
 <i>This preference controls how many bytes of a queried image to decode at one given time.</i>
 
