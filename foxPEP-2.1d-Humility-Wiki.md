@@ -23,7 +23,7 @@
 
 <b>image.mem.decode_bytes_at_a_time - 65536</b>
 
-<i>This preference controls how many bytes of a queried image to decode at one given time.</i>
+<i>This preference controls how many bytes of a queried image to decode at a given time.</i>
 
 <b>image.mem.max_ms_before_yield - 0</b>
 
