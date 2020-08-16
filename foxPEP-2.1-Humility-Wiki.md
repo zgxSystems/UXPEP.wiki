@@ -267,4 +267,4 @@
 
 <b>privacy.trackingprotection.enabled - true</b>
 
-<i>Causes certain functions on specific sites to rarely break.</i>
+<i>Causes certain functions on specific sites in specific environments to rarely break.</i>
