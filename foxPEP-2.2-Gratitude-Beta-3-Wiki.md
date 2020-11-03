@@ -45,6 +45,14 @@
 
 <i>This preference controls the state of component alpha, or subpixel anti-aliasing.</i>
 
+<b>layout.css.osx-font-smoothing.enabled - false</b>
+
+<i>This preference determines the state of font smoothing on macOS.</i>
+
+<b>network.dns.disablePrefetchFromHTTPS - false</b>
+
+<i>This preference determines if the browser will prefetch content from HTTPS servers.</i>
+
 <b>nglayout.initialpaint.delay - 0</b>
 
 <i>This preference controls how long the browser will wait to repaint the page while loading.</i>
@@ -109,11 +117,15 @@
 
 <i>This preference determines the state of the browser’s built-in accessibility tools.</i>
 
+<b>app.update.enabled - false</b>
+
+<i>This preference determines if the browser will notify the user if new versions are available.</i>
+
 <b>browser.cache.disk.enable - false</b>
 
 <i>This preference determines if the browser will use the system hard disk for caching.</i>
 
-<b>browser.cache.memory.max_entry_size - 640</b>
+<b>browser.cache.memory.max_entry_size - 1280</b>
 
 <i>This preference controls the maximum size of an entry stored in memory.</i>
 
@@ -129,7 +141,7 @@
 
 <i>This preference determines how many pages the browser will store in memory for later use.</i>
 
-<b>browser.sessionstore.interval - 900000</b>
+<b>browser.sessionstore.interval - 300000</b>
 
 <i>This preference determines how often (in ms) the browser backs up the current session.</i>
 
@@ -139,7 +151,11 @@
 
 <b>browser.urlbar.delay - 0</b>
 
-<i>This preference determines how fast the autocomplete feature will display under the address bar as soon as text is entered into it.</i>
+<i>This preference determines how quickly website suggestions will display under the address bar as soon as text is entered into it.</i>
+
+<b>extensions.blocklist.enabled - false</b>
+
+<i>This preference determines if the browser will consult its built-in extension blocklist before installing an extension.</i>
 
 <b>media.webm.enabled - false</b>
 
@@ -153,13 +169,25 @@
 
 <i>This preference controls the state of IPv6 queries.</i>
 
+<b>services.sync.enabled - false</b>
+
+<i>This preference controls the state of Firefox Sync.</i>
+
 
 <b>Engine Four – Browser Hardening</b>
 -
 
-<b>beacon.enabled - false</b>
+<b>browser.safebrowsing.downloads.enabled - false</b>
 
-<i>This preference controls websites' ability to track the browser after it has left the site.</i>
+<i>This preference determines if the browser will refer to the Google Safe Browsing database before downloading a file.</i>
+
+<b>browser.safebrowsing.malware.enabled - false</b>
+
+<i>This preference determines if the browser will refer to the Google Safe Browsing database before connecting to a server.</i>
+
+<b>browser.safebrowsing.phishing.enabled - false</b>
+
+<i>This preference determines if the browser will refer to the Google Safe Browsing database before visiting a website.</i>
 
 <b>browser.send_pings - false</b>
 
@@ -219,7 +247,7 @@
 
 <b>network.predictor.enabled - false</b>
 
-<i>This preference controls the state of the browser predictor.</i>
+<i>This preference controls the state of link prediction functionality..</i>
 
 <b>privacy.firstparty.isolate - true</b>
 
@@ -251,7 +279,7 @@
 
 <b>network.dns.localDomains - (Refer To Engine Configuration)</b>
 
-<i>This preference effectively specifies which domains the browser should block by redirecting their addresses to the OS instead of the DNS server. It is in essence, a built-in hosts file.</i>
+<i>This preference effectively specifies which domains the browser should block by redirecting their addresses to the OS instead of the DNS server. It is, in essence, a built-in hosts file configured to block all ad, tracking, and fingerprinting domains within the top 100 most visited websites on the Internet (as of Summer 2020).</i>
 
 
 <b>Known Issues</b>
@@ -263,7 +291,7 @@
 
 <b>media.webm.enabled - false</b>
 
-<i>Causes certain YouTube videos to not play on (mostly) older operating systems lacking the required MP4 libraries; this is likely fixable by simply installing the required MP4 libraries.</i>
+<i>Causes certain YouTube videos to not play on (mostly) older operating systems lacking the required MP4 libraries; this is usually fixable by simply installing the required MP4 libraries.</i>
 
 <b>privacy.trackingprotection.enabled - true</b>
 
