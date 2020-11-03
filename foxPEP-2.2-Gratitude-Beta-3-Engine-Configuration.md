@@ -10,7 +10,7 @@ Engine One – Content Rendering
 7. image.mem.max_ms_before_yield;0
 8. image.onload.decode.limit;0
 9. layers.acceleration.enabled;true
-**10.** layers.acceleration.force-enabled;true
+10. layers.acceleration.force-enabled;true
 11. layers.componentalpha.enabled;false
 12. layout.css.osx-font-smoothing.enabled;false
 13. network.dns.disablePrefetchFromHTTPS;false
@@ -34,7 +34,7 @@ Engine Two – Scrolling Fluidity
 7. layout.frame_rate.precise;true
 8. mousewheel.acceleration.start;1
 9. mousewheel.min_line_scroll_amount;20
-**10.** toolkit.scrollbox.smoothScroll;false
+10. toolkit.scrollbox.smoothScroll;false
 11. toolkit.scrollbox.verticalScrollDistance;5
 12. webgl.max-warnings-per-context;0
 
@@ -55,7 +55,7 @@ Engine Three – Resource Efficiency
 7. browser.sessionhistory.max_entries;9
 8. browser.sessionhistory.max_total_viewers;0
 9. browser.sessionstore.interval;300000
-**10.** browser.tabs.animate;false
+10. browser.tabs.animate;false
 11. browser.urlbar.delay;0
 12. extensions.blocklist.enabled;false
 13. media.webm.enabled;false
@@ -81,7 +81,7 @@ Engine Four – Browser Hardening
 7. dom.event.clipboardevents.enabled;false
 8. experiments.enabled;false
 9. geo.enabled;false
-**10.** media.navigator.enabled;false
+10. media.navigator.enabled;false
 11. media.peerconnection.enabled;false
 12. network.allow-experiments;false
 13. network.cookie.cookieBehavior;1
@@ -91,7 +91,7 @@ Engine Four – Browser Hardening
 17. network.IDN_show_punycode;true
 18. network.predictor.enabled;false
 19. privacy.firstparty.isolate;true
-**20.** privacy.trackingprotection.enabled;true
+20. privacy.trackingprotection.enabled;true
 21. privacy.trackingprotection.cryptomining.enabled;true
 22. privacy.trackingprotection.fingerprinting.enabled;true
 23. social.remote-install.enabled;false
