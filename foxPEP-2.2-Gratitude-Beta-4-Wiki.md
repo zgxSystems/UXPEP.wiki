@@ -143,7 +143,7 @@
 
 <b>browser.urlbar.delay - 0</b>
 
-<i>This preference determines how quickly website suggestions will display under the address bar as soon as text is entered into it.</i>
+<i>This preference determines how quickly website suggestions will display under the address bar as soon as text is entered.</i>
 
 <b>dom.ipc.processHangMonitor - false</b>
 
