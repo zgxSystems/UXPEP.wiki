@@ -153,6 +153,14 @@
 
 <i>This preference determines how quickly website suggestions will display under the address bar as soon as text is entered into it.</i>
 
+<b>dom.ipc.processHangMonitor - false</b>
+
+<i>This preference determines the state of onboard process hang monitoring.</i>
+
+<b>dom.ipc.reportProcessHangs - false</b>
+
+<i>This preference determines if the process hang monitor will report detected hangs.</i>
+
 <b>extensions.blocklist.enabled - false</b>
 
 <i>This preference determines if the browser will consult its built-in extension blocklist before installing an extension.</i>
