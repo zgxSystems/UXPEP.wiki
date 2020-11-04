@@ -54,18 +54,18 @@ Engine Three – Resource Efficiency
 6. browser.sessionhistory.max_entries;9
 7. browser.sessionhistory.max_total_viewers;0
 8. browser.sessionstore.interval;300000
-9. browser.tabs.animate;false
-10. browser.urlbar.delay;0
-11. dom.ipc.processHangMonitor;false
-12. dom.ipc.processPriorityManager.enabled;true
-13. dom.ipc.reportProcessHangs;false
-14. extensions.blocklist.enabled;false
-15. media.webm.enabled;false
-16. memory.free_dirty_pages;true
-17. network.dns.disableIPv6;true
-18. services.sync.enabled;false
+9. browser.urlbar.delay;0
+10. dom.ipc.processHangMonitor;false
+11. dom.ipc.processPriorityManager.enabled;true
+12. dom.ipc.reportProcessHangs;false
+13. extensions.blocklist.enabled;false
+14. media.webm.enabled;false
+15. memory.free_dirty_pages;true
+16. network.dns.disableIPv6;true
+17. services.sync.enabled;false
+18. ui.prefersReducedMotion;1
 
-Engine Three disables accessibility services, update notifications, disk caching, offline caching, Firefox Pocket, tab animations, process hang monitoring, extension blocking, WebM video compatibility, IPv6 DNS lookups, and Firefox Sync. It enables process priority management and intelligent memory allocation. It also sets the maximum memory cache entry size to 1,280 kilobytes, maximum session history entries to 9, maximum session history viewers to 0, session store interval to 300,000 milliseconds, and address bar suggestions delay to 0.
+Engine Three disables accessibility services, update notifications, disk caching, offline caching, Firefox Pocket, process hang monitoring, extension blocking, WebM video compatibility, IPv6 DNS lookups, and Firefox Sync. It enables process priority management, intelligent memory allocation, and reduced UI motion. It also sets the maximum session history entries to 9, maximum session history viewers to 0, session store interval to 300,000 milliseconds, and address bar suggestions delay to 0.
 
 Engine Four – Browser Hardening
 -
