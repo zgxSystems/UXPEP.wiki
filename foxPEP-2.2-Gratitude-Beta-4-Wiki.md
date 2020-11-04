@@ -125,10 +125,6 @@
 
 <i>This preference determines if the browser will use the system hard disk for caching.</i>
 
-<b>browser.cache.memory.max_entry_size - 1280</b>
-
-<i>This preference controls the maximum size of an entry stored in memory.</i>
-
 <b>browser.cache.offline.enable - false</b>
 
 <i>This preference determines if the browser will cache data when offline to use in the future.</i>
@@ -156,6 +152,10 @@
 <b>dom.ipc.processHangMonitor - false</b>
 
 <i>This preference determines the state of onboard process hang monitoring.</i>
+
+<b>dom.ipc.processPriorityManager.enabled - true</b>
+
+<i>This preference determines the state of onboard process priority management.</i>
 
 <b>dom.ipc.reportProcessHangs - false</b>
 
