@@ -141,10 +141,6 @@
 
 <i>This preference determines how often (in ms) the browser backs up the current session.</i>
 
-<b>browser.tabs.animate - false</b>
-
-<i>This preference determines if the browser will animate opening or closing a tab.</i>
-
 <b>browser.urlbar.delay - 0</b>
 
 <i>This preference determines how quickly website suggestions will display under the address bar as soon as text is entered into it.</i>
@@ -180,6 +176,10 @@
 <b>services.sync.enabled - false</b>
 
 <i>This preference controls the state of Firefox Sync.</i>
+
+<b>ui.prefersReducedMotion - 1</b>
+
+<i>This preference determines if the browser will reduce UI motion on Firefox 63 and later.</i>
 
 
 <b>Engine Four – Browser Hardening</b>
