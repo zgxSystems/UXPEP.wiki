@@ -57,18 +57,15 @@ Engine Three – Resource Efficiency
 9. browser.sessionstore.interval;300000
 10. browser.tabs.animate;false
 11. browser.urlbar.delay;0
-12. extensions.blocklist.enabled;false
-13. media.webm.enabled;false
-14. memory.free_dirty_pages;true
-15. network.dns.disableIPv6;true
-16. services.sync.enabled;false
+12. dom.ipc.processHangMonitor;false
+13. dom.ipc.reportProcessHangs;false
+14. extensions.blocklist.enabled;false
+15. media.webm.enabled;false
+16. memory.free_dirty_pages;true
+17. network.dns.disableIPv6;true
+18. services.sync.enabled;false
 
-Engine Three disables accessibility services, update notifications, disk caching, offline
-caching, Firefox Pocket, tab animations, extension blocking, WebM video compatibility, IPv6
-DNS lookups, and Firefox Sync. It enables intelligent memory allocation. It also sets the
-maximum memory cache entry size to 1,280 kilobytes, maximum session history entries to 9,
-maximum session history viewers to 0, session store interval to 300,000 milliseconds, and
-address bar suggestions delay to 0.
+Engine Three disables accessibility services, update notifications, disk caching, offline caching, Firefox Pocket, tab animations, process hang monitoring, extension blocking, WebM video compatibility, IPv6 DNS lookups, and Firefox Sync. It enables intelligent memory allocation. It also sets the maximum memory cache entry size to 1,280 kilobytes, maximum session history entries to 9, maximum session history viewers to 0, session store interval to 300,000 milliseconds, and address bar suggestions delay to 0.
 
 Engine Four – Browser Hardening
 -
