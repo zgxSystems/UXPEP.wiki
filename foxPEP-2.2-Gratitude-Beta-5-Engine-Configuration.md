@@ -16,11 +16,7 @@ Engine One – Content Rendering
 13. network.dns.disablePrefetchFromHTTPS;false
 14. nglayout.initialpaint.delay;0
 
-Engine One disables color management, multi sample anti-aliasing, component alpha, and
-macOS font smoothing. It enables Xrender, graphics library multi-threading, forced hardware
-(GPU) acceleration, and HTTPS prefetching. It also sets image timeweight to 0, decoded
-bytes at a time to 65,536, image yield time to 0, image decoding limits to 0, and page painting
-delay to 0.
+Engine One disables color management, multi sample anti-aliasing, component alpha, and macOS font smoothing. It enables Xrender, graphics library multi-threading, forced hardware (GPU) acceleration, and HTTPS prefetching. It also sets image timeweight to 0, decoded bytes at a time to 65,536, image yield time to 0, image decoding limits to 0, and page painting delay to 0.
 
 Engine Two – Scrolling Fluidity
 -
@@ -38,9 +34,7 @@ Engine Two – Scrolling Fluidity
 11. toolkit.scrollbox.verticalScrollDistance;5
 12. webgl.max-warnings-per-context;0
 
-Engine Two disables smooth scrolling and WebGL context warnings. It enables WebRender. It
-also sets the frame rate to 60, mousewheel acceleration threshold to 1, line scroll amount to
-20, and vertical scroll distance to 5.
+Engine Two disables smooth scrolling and WebGL context warnings. It enables WebRender. It also sets the frame rate to 60, mousewheel acceleration threshold to 1, line scroll amount to 20, and vertical scroll distance to 5.
 
 
 Engine Three – Resource Efficiency
@@ -69,37 +63,36 @@ Engine Three disables accessibility services, update notifications, disk caching
 
 Engine Four – Browser Hardening
 -
-1. browser.safebrowsing.downloads.enabled;false
-2. browser.safebrowsing.malware.enabled;false
-3. browser.safebrowsing.phishing.enabled;false
-4. browser.send_pings;false
-5. datareporting.policy.dataSubmissionEnabled;false
-6. device.sensors.enabled;false
-7. dom.event.clipboardevents.enabled;false
-8. experiments.enabled;false
-9. geo.enabled;false
-10. media.navigator.enabled;false
-11. media.peerconnection.enabled;false
-12. network.allow-experiments;false
-13. network.cookie.cookieBehavior;1
-14. network.http.referer.trimmingPolicy;1
-15. network.http.referer.XOriginTrimmingPolicy;1
-16. network.http.speculative-parallel-limit;0
-17. network.IDN_show_punycode;true
-18. network.predictor.enabled;false
-19. privacy.firstparty.isolate;true
-20. privacy.trackingprotection.enabled;true
-21. privacy.trackingprotection.cryptomining.enabled;true
-22. privacy.trackingprotection.fingerprinting.enabled;true
-23. social.remote-install.enabled;false
-24. social.toast-notifications.enabled;false
 
-Engine Four disables Google Safe Browsing, browser pinging functionality, Firefox Telemetry,
-device sensor interfacing, clipboard monitoring, autonomous studies, geolocation
-functionality, device camera / microphone interfacing, WebRTC, third-party cookies,
-speculative connections, link prediction services, and various social functionalities. It enables
-Punycode translations, First-Party isolation, and integrated tracking protection. It also sets the
-referer trimming policies to 1.
+1. app.normandy.enabled;false
+2. app.shield.optoutstudies.enabled;false
+3. browser.safebrowsing.downloads.enabled;false
+4. browser.safebrowsing.malware.enabled;false
+5. browser.safebrowsing.phishing.enabled;false
+6. browser.send_pings;false
+7. datareporting.policy.dataSubmissionEnabled;false
+8. device.sensors.enabled;false
+9. dom.event.clipboardevents.enabled;false
+10. experiments.enabled;false
+11. geo.enabled;false
+12. media.navigator.enabled;false
+13. media.peerconnection.enabled;false
+14. network.allow-experiments;false
+15. network.cookie.cookieBehavior;1
+16. network.http.referer.trimmingPolicy;1
+17. network.http.referer.XOriginTrimmingPolicy;1
+18. network.http.speculative-parallel-limit;0
+19. network.IDN_show_punycode;true
+20. network.predictor.enabled;false
+21. privacy.firstparty.isolate;true
+22. privacy.trackingprotection.enabled;true
+23. privacy.trackingprotection.cryptomining.enabled;true
+24. privacy.trackingprotection.fingerprinting.enabled;true
+25. social.remote-install.enabled;false
+26. social.toast-notifications.enabled;false
+
+Engine Four disables remote browser management, autonomous studies, Google Safe Browsing, browser pinging functionality, Firefox Telemetry,
+device sensor interfacing, clipboard monitoring, geolocation functionality, device camera / microphone interfacing, WebRTC, third-party cookies, speculative connections, link prediction services, and various social functionalities. It enables Punycode translations, First-Party isolation, and integrated tracking protection. It also sets the referer trimming policies to 1.
 
 
 Engine Five – Bloat Trimming
