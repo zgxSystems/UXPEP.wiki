@@ -287,7 +287,7 @@
 
 <b>layers.acceleration.force-enabled - true</b>
 
-<i>Causes certain images to render in colored hue on certain fringe browsers; may also cause various other issues on specific graphics hardware - i.e. glitching, crashing, etc.</i>
+<i>Causes certain images to render in colored hue on certain fringe browsers; may also cause various other issues on specific graphics hardware - i.e. glitching, crashing, etc. This can also bottleneck performance if the system CPU is more powerful than the system GPU.</i>
 
 <b>media.webm.enabled - false</b>
 
