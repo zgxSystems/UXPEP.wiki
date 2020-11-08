@@ -213,14 +213,6 @@
 
 <i>This preference controls the state of Firefox Health Report on versions 41 and up.</i>
 
-<b>device.sensors.enabled - false</b>
-
-<i>This preference controls websites' ability to read embedded device environmental sensors.</i>
-
-<b>dom.event.clipboardevents.enabled - false</b>
-
-<i>This preference controls websites' ability to record instances of using the system clipboard.</i>
-
 <b>experiments.enabled - false</b>
 
 <i>This preference determines if the browser can conduct experimental studies.</i>
@@ -244,14 +236,6 @@
 <b>network.cookie.cookieBehavior - 1</b>
 
 <i>This preference controls how the browser manages cookies.</i>
-
-<b>network.http.referer.trimmingPolicy - 1</b>
-
-<i>This preference controls the amount of referrer to send regardless of origin.</i>
-
-<b>network.http.referer.XOriginTrimmingPolicy - 1</b>
-
-<i>This preference controls the amount of referrer to send between origins.</i>
 
 <b>network.http.speculative-parallel-limit - 0</b>
 
