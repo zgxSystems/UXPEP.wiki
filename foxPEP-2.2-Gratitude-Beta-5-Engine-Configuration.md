@@ -71,28 +71,23 @@ Engine Four – Browser Hardening
 5. browser.safebrowsing.phishing.enabled;false
 6. browser.send_pings;false
 7. datareporting.policy.dataSubmissionEnabled;false
-8. device.sensors.enabled;false
-9. dom.event.clipboardevents.enabled;false
-10. experiments.enabled;false
-11. geo.enabled;false
-12. media.navigator.enabled;false
-13. media.peerconnection.enabled;false
-14. network.allow-experiments;false
-15. network.cookie.cookieBehavior;1
-16. network.http.referer.trimmingPolicy;1
-17. network.http.referer.XOriginTrimmingPolicy;1
-18. network.http.speculative-parallel-limit;0
-19. network.IDN_show_punycode;true
-20. network.predictor.enabled;false
-21. privacy.firstparty.isolate;true
-22. privacy.trackingprotection.enabled;true
-23. privacy.trackingprotection.cryptomining.enabled;true
-24. privacy.trackingprotection.fingerprinting.enabled;true
-25. social.remote-install.enabled;false
-26. social.toast-notifications.enabled;false
+8. experiments.enabled;false
+9. geo.enabled;false
+10. media.navigator.enabled;false
+11. media.peerconnection.enabled;false
+12. network.allow-experiments;false
+13. network.cookie.cookieBehavior;1
+14. network.http.speculative-parallel-limit;0
+15. network.IDN_show_punycode;true
+16. network.predictor.enabled;false
+17. privacy.firstparty.isolate;true
+18. privacy.trackingprotection.enabled;true
+19. privacy.trackingprotection.cryptomining.enabled;true
+20. privacy.trackingprotection.fingerprinting.enabled;true
+21. social.remote-install.enabled;false
+22. social.toast-notifications.enabled;false
 
-Engine Four disables remote browser management, autonomous studies, Google Safe Browsing, browser pinging functionality, Firefox Telemetry,
-device sensor interfacing, clipboard monitoring, geolocation functionality, device camera / microphone interfacing, WebRTC, third-party cookies, speculative connections, link prediction services, and various social functionalities. It enables Punycode translations, First-Party isolation, and integrated tracking protection. It also sets the referer trimming policies to 1.
+Engine Four disables remote browser management, autonomous studies, Google Safe Browsing, browser pinging functionality, Firefox Telemetry, autonomous geolocation functionality, device camera / microphone interfacing, WebRTC, third-party cookies, speculative connections, link prediction services, and various social functionalities. It enables Punycode translations, First-Party isolation, and integrated tracking protection.
 
 
 Engine Five – Bloat Trimming
