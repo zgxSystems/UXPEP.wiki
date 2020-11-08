@@ -185,6 +185,14 @@
 <b>Engine Four – Browser Hardening</b>
 -
 
+<b>app.normandy.enabled - false</b>
+
+<i>This preference determines the state of remote browser management.</i>
+
+<b>app.shield.optoutstudies.enabled - false</b>
+
+<i>This preference determines the state of autonomous browser studies.</i>
+
 <b>browser.safebrowsing.downloads.enabled - false</b>
 
 <i>This preference determines if the browser will refer to the Google Safe Browsing database before downloading a file.</i>
