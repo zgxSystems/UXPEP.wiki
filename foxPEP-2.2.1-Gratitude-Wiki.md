@@ -119,7 +119,7 @@
 
 <b>app.update.enabled - false</b>
 
-<i>This preference determines if the browser will notify the user if new versions are available.</i>
+<i>This preference determines if the browser will periodically check for browser version updates.</i>
 
 <b>browser.cache.disk.enable - false</b>
 
@@ -149,10 +149,6 @@
 
 <i>This preference determines the state of onboard process hang monitoring.</i>
 
-<b>dom.ipc.processPriorityManager.enabled - true</b>
-
-<i>This preference determines the state of onboard process priority management.</i>
-
 <b>dom.ipc.reportProcessHangs - false</b>
 
 <i>This preference determines if the process hang monitor will report detected hangs.</i>
@@ -160,6 +156,10 @@
 <b>extensions.blocklist.enabled - false</b>
 
 <i>This preference determines if the browser will consult its built-in extension blocklist before installing an extension.</i>
+
+<b>extensions.update.enabled - false</b>
+
+<i>This preference determines if the browser will periodically check for extension version updates.</i>
 
 <b>media.webm.enabled - false</b>
 
