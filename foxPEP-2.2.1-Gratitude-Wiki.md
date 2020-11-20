@@ -119,7 +119,7 @@
 
 <b>app.update.enabled - false</b>
 
-<i>This preference determines if the browser will periodically check for browser version updates.</i>
+<i>This preference determines if the browser will periodically check for browser updates.</i>
 
 <b>browser.cache.disk.enable - false</b>
 
@@ -159,7 +159,7 @@
 
 <b>extensions.update.enabled - false</b>
 
-<i>This preference determines if the browser will periodically check for extension version updates.</i>
+<i>This preference determines if the browser will periodically check for extension updates.</i>
 
 <b>media.webm.enabled - false</b>
 
@@ -291,7 +291,7 @@
 
 <b>media.webm.enabled - false</b>
 
-<i>Causes certain YouTube videos to not play on (mostly) older operating systems lacking the required MP4 libraries; this is usually fixable by simply installing the required MP4 libraries.</i>
+<i>Causes certain YouTube videos to not play on (mostly) older operating systems lacking the required MP4 libraries; this is usually fixable by installing the required MP4 libraries, or by simply reverting the preference to default.</i>
 
 <b>privacy.trackingprotection.enabled - true</b>
 
