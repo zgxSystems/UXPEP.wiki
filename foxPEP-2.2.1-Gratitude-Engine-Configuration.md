@@ -59,7 +59,7 @@ Engine Three – Resource Efficiency
 17. services.sync.enabled;false
 18. ui.prefersReducedMotion;1
 
-Engine Three disables accessibility services, update notifications, disk caching, offline caching, Firefox Pocket, process hang monitoring, extension blocking, extension updating, WebM video compatibility, IPv6 DNS lookups, and Firefox Sync. It enables intelligent memory allocation, and reduced UI motion. It also sets the maximum session history entries to 9, maximum session history viewers to 0, session store interval to 300,000 milliseconds, and address bar suggestions delay to 0.
+Engine Three disables accessibility services, update notifications, disk caching, offline caching, Firefox Pocket, process hang monitoring, extension blocking, extension updating, WebM video compatibility, IPv6 DNS lookups, and Firefox Sync. It enables intelligent memory allocation and reduced UI motion. It also sets the maximum session history entries to 9, maximum session history viewers to 0, session store interval to 300,000 milliseconds, and address bar suggestions delay to 0.
 
 Engine Four – Browser Hardening
 -
