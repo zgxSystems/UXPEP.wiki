@@ -22,17 +22,15 @@ Engine Two – Scrolling Fluidity
 -
 
 1. general.smoothScroll;false
-2. gfx.canvas.azure.backends;direct2d1.1,skia,cg,cairo
-3. gfx.content.azure.backends;direct2d1.1,skia,cg,cairo
-4. gfx.webrender.all;true
-5. layers.offmainthreadcomposition.frame-rate;60
-6. layout.frame_rate;60
-7. layout.frame_rate.precise;true
-8. mousewheel.acceleration.start;1
-9. mousewheel.min_line_scroll_amount;20
-10. toolkit.scrollbox.smoothScroll;false
-11. toolkit.scrollbox.verticalScrollDistance;5
-12. webgl.max-warnings-per-context;0
+2. gfx.webrender.all;true
+3. layers.offmainthreadcomposition.frame-rate;60
+4. layout.frame_rate;60
+5. layout.frame_rate.precise;true
+6. mousewheel.acceleration.start;1
+7. mousewheel.min_line_scroll_amount;20
+8. toolkit.scrollbox.smoothScroll;false
+9. toolkit.scrollbox.verticalScrollDistance;5
+10. webgl.max-warnings-per-context;0
 
 Engine Two disables smooth scrolling and WebGL context warnings. It enables WebRender. It also sets the frame rate to 60, mousewheel acceleration threshold to 1, line scroll amount to 20, and vertical scroll distance to 5.
 
@@ -80,14 +78,13 @@ Engine Four – Browser Hardening
 14. network.http.speculative-parallel-limit;0
 15. network.IDN_show_punycode;true
 16. network.predictor.enabled;false
-17. privacy.firstparty.isolate;true
-18. privacy.trackingprotection.enabled;true
-19. privacy.trackingprotection.cryptomining.enabled;true
-20. privacy.trackingprotection.fingerprinting.enabled;true
-21. social.remote-install.enabled;false
-22. social.toast-notifications.enabled;false
+17. privacy.trackingprotection.enabled;true
+18. privacy.trackingprotection.cryptomining.enabled;true
+19. privacy.trackingprotection.fingerprinting.enabled;true
+20. social.remote-install.enabled;false
+21. social.toast-notifications.enabled;false
 
-Engine Four disables remote browser management, autonomous studies, Google Safe Browsing, browser pinging functionality, Firefox Telemetry, autonomous geolocation functionality, device camera / microphone interfacing, WebRTC, third-party cookies, speculative connections, link prediction services, and various social functionalities. It enables Punycode translations, First-Party isolation, and integrated tracking protection.
+Engine Four disables remote browser management, autonomous studies, Google Safe Browsing, browser pinging functionality, Firefox Telemetry, autonomous geolocation functionality, device camera / microphone interfacing, WebRTC, third-party cookies, speculative connections, link prediction services, and various social functionalities. It enables Punycode translations and integrated tracking protection.
 
 
 Engine Five – Bloat Trimming
@@ -152,12 +149,11 @@ o,sync.adkernel.com,sync.go.sonobi.com,sync.ipredictive.com,sync.smartadserver.c
 tm.everesttech.net,tag.bounceexchange.com,tag.idsync.analytics.yahoo.com,tag.researchno
 w.com,tags.bkrtx.com,tags-
 cdn.deployads.com,tags.crwdcntrl.net,tapestry.tapad.com,tlx.3lift.com,tpc.googlesyndication.c
-om,t.pubmatic.com,trk.vidible.tv,ufzua-
-051ht.ads.tremorhub.com,universal.iperceptions.com,u.openx.net,ups.analytics.yahoo.com,u
+om,t.pubmatic.com,trk.vidible.tv,universal.iperceptions.com,u.openx.net,ups.analytics.yahoo.com,u
 sermatch.krxd.net,us-trc-events.taboola.com,us-
 u.openx.net,us.y.atwola.com,video.adaptv.advertising.com,vid.springserve.com,web.hb.ad.cp
 e.dotomi.com,www.bizographics.com,www.dianomi.com,www.dwin1.com,www.everestjs.net,
 www.facebook.com,widgets.outbrain.com,www.google-
 analytics.com,www.googleadservices.com,www.googletagservices.com,z.moatads.com”
 
-Engine Five blocks all ad, tracking, and fingerprinting domains within the top 100 most visited websites on the Internet (as of Summer 2020).
+Engine Five blocks most ad, tracking, and fingerprinting domains within the top 100 most visited websites on the Internet (as of Summer 2020).
