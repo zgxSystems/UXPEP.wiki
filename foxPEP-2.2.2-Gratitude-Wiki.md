@@ -65,14 +65,6 @@
 
 <i>This preference controls the state of smooth scrolling.</i>
 
-<b>gfx.canvas.azure.backends - direct2d1.1,skia,cg,cairo</b>
-
-<i>This preference determines the backend to use when rendering the page canvas. Windows systems will default to Direct2D, with Skia as a fallback. macOS systems will default to Skia, with Core Graphics as a fallback. UNIX systems will default to Skia, with Cairo as a fallback.</i>
-
-<b>gfx.content.azure.backends - direct2d1.1,skia,cg,cairo</b>
-
-<i>This preference determines the backend to use when rendering the page canvas. Windows systems will default to Direct2D, with Skia as a fallback. macOS systems will default to Skia, with Core Graphics as a fallback. UNIX systems will default to Skia, with Cairo as a fallback.</i>
-
 <b>gfx.webrender.all - true</b>
 
 <i>This preference controls the state of WebRender.</i>
@@ -249,10 +241,6 @@
 
 <i>This preference controls the state of link prediction functionality..</i>
 
-<b>privacy.firstparty.isolate - true</b>
-
-<i>This preference controls the isolation of cookies to first party domains.</i>
-
 <b>privacy.trackingprotection.enabled - true</b>
 
 <i>This preference controls the state of built-in tracking protection.</i>
@@ -279,7 +267,7 @@
 
 <b>network.dns.localDomains - (Refer To Engine Configuration)</b>
 
-<i>This preference effectively specifies which domains the browser should block by redirecting their addresses to the OS instead of the DNS server. It is, in essence, a built-in hosts file configured to block all ad, tracking, and fingerprinting domains within the top 100 most visited websites on the Internet (as of Summer 2020).</i>
+<i>This preference effectively specifies which domains the browser should block by redirecting their addresses to the OS instead of the DNS server. It is, in essence, a built-in hosts file configured to block most ad, tracking, and fingerprinting domains within the top 100 most visited websites on the Internet (as of Summer 2020).</i>
 
 
 <b>Known Issues</b>
@@ -291,7 +279,7 @@
 
 <b>media.webm.enabled - false</b>
 
-<i>Causes certain YouTube videos to not play on (mostly) older operating systems lacking the required MP4 libraries; this is usually fixable by installing the required MP4 libraries, or by simply reverting the preference to default.</i>
+<i>Causes certain YouTube videos to not play on (mostly) older operating systems lacking the required MP4 libraries; this is usually fixable by installing the required MP4 libraries, or by simply reverting the preference to default. For instance, this can be resolved on Windows by installing Media Player Codec Pack, available @ https://www.mediaplayercodecpack.com/.</i>
 
 <b>privacy.trackingprotection.enabled - true</b>
 
